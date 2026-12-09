@@ -1,0 +1,181 @@
+// -------------------------------------------------------
+// HIER DEINE PROJEKTE EINTRAGEN
+// image: Bilddatei in assets/ ablegen und Pfad angeben.
+// github: Link zum Repository. demo: optionale Live-Demo.
+// -------------------------------------------------------
+const projects = [
+  {
+    number: "01",
+    title: "Projekt Eins",
+    category: { de: "Webentwicklung", en: "Web development" },
+    year: "2025",
+    description: {
+      de: "Beschreibe hier kurz dein Projekt: Was macht es, welches Problem löst es und was war deine Aufgabe?",
+      en: "Briefly describe your project: what it does, which problem it solves and what your contribution was."
+    },
+    image: "assets/project-01.svg",
+    imageAlt: { de: "Abstrakte Vorschau für Projekt Eins", en: "Abstract preview for Project One" },
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/DEIN-NAME/PROJEKT-EINS",
+    demo: ""
+  },
+  {
+    number: "02",
+    title: "Projekt Zwei",
+    category: { de: "Anwendung", en: "Application" },
+    year: "2025",
+    description: {
+      de: "Füge eine weitere Arbeit hinzu. Nenne interessante Funktionen, verwendete Technologien oder was du dabei gelernt hast.",
+      en: "Add another piece of work. Mention interesting features, technologies used or what you learned."
+    },
+    image: "assets/project-02.svg",
+    imageAlt: { de: "Abstrakte Vorschau für Projekt Zwei", en: "Abstract preview for Project Two" },
+    tags: ["Python", "API", "Git"],
+    github: "https://github.com/DEIN-NAME/PROJEKT-ZWEI",
+    demo: ""
+  },
+  {
+    number: "03",
+    title: "Projekt Drei",
+    category: { de: "Experiment", en: "Experiment" },
+    year: "2024",
+    description: {
+      de: "Auch kleinere Experimente oder Lernprojekte sind willkommen. Zeige, womit du dich beschäftigt hast.",
+      en: "Smaller experiments and learning projects belong here too. Show what you have been exploring."
+    },
+    image: "assets/project-03.svg",
+    imageAlt: { de: "Abstrakte Vorschau für Projekt Drei", en: "Abstract preview for Project Three" },
+    tags: ["Design", "UI", "Prototyping"],
+    github: "https://github.com/DEIN-NAME/PROJEKT-DREI",
+    demo: ""
+  },
+  {
+    number: "04",
+    title: "Projekt Vier",
+    category: { de: "Weitere Arbeit", en: "More work" },
+    year: "2024",
+    description: {
+      de: "Du kannst beliebig viele Projekte ergänzen. Kopiere dafür einfach einen weiteren Eintrag in diese Liste.",
+      en: "You can add as many projects as you like. Just copy another entry into this list."
+    },
+    image: "assets/project-04.svg",
+    imageAlt: { de: "Abstrakte Vorschau für Projekt Vier", en: "Abstract preview for Project Four" },
+    tags: ["Tools", "Code", "Learning"],
+    github: "https://github.com/DEIN-NAME/PROJEKT-VIER",
+    demo: ""
+  }
+];
+
+const translations = {
+  de: {
+    navProjects: "Projekte", navAbout: "Über mich", navContact: "Kontakt",
+    eyebrow: "PERSÖNLICHES PORTFOLIO",
+    heroTitle: 'Ideen werden zu<br><span class="gradient-text">digitalen Projekten.</span>',
+    heroDescription: "Willkommen auf meinem Portfolio. Hier findest du eine Auswahl meiner Projekte, Experimente und Dinge, die ich mit Leidenschaft entwickle.",
+    viewProjects: "Projekte entdecken", moreAbout: "Mehr über mich", meta: "LERNEN · BAUEN · VERBESSERN",
+    chipCreative: "Kreativ denken", projectsEyebrow: "AUSGEWÄHLTE ARBEITEN", projectsTitle: "Meine Projekte",
+    projectsIntro: "Eine Sammlung von Ideen, an denen ich gearbeitet habe. Weitere Projekte folgen.",
+    editHint: "Tipp: Passe die Beispielprojekte in", editHintEnd: "an deine eigenen Arbeiten an.",
+    aboutEyebrow: "DIE PERSON DAHINTER", aboutTitle: 'Hi, ich bin<br><span class="gradient-text">[Dein Name].</span>',
+    aboutText: "Ich interessiere mich für Technologie, kreative Problemlösungen und die Entwicklung digitaler Erlebnisse. Dieses Portfolio zeigt, woran ich arbeite und was ich dabei lerne.",
+    aboutNote: "Ersetze diesen Text durch ein paar persönliche Sätze über dich, deine Interessen und deine Ziele.",
+    githubProfile: "Mein GitHub-Profil", contactEyebrow: "IN VERBINDUNG BLEIBEN",
+    contactTitle: 'Eine Idee im Kopf?<br><span class="gradient-text">Lass uns sprechen.</span>',
+    contactText: "Du möchtest mehr über eines meiner Projekte erfahren oder dich austauschen? Ich freue mich auf deine Nachricht.",
+    writeEmail: "E-Mail schreiben", footer: "Mit Neugier und Code erstellt.", backTop: "Zurück nach oben ↑",
+    github: "GitHub ansehen", demo: "Live-Demo"
+  },
+  en: {
+    navProjects: "Projects", navAbout: "About", navContact: "Contact",
+    eyebrow: "PERSONAL PORTFOLIO",
+    heroTitle: 'Turning ideas into<br><span class="gradient-text">digital projects.</span>',
+    heroDescription: "Welcome to my portfolio. Explore a selection of projects, experiments and things I love building.",
+    viewProjects: "Explore projects", moreAbout: "More about me", meta: "LEARN · BUILD · IMPROVE",
+    chipCreative: "Think creatively", projectsEyebrow: "SELECTED WORK", projectsTitle: "My projects",
+    projectsIntro: "A collection of ideas I've been working on. More projects coming soon.",
+    editHint: "Tip: Customize the example projects in", editHintEnd: "with your own work.",
+    aboutEyebrow: "THE PERSON BEHIND IT", aboutTitle: 'Hey, I’m<br><span class="gradient-text">[Your Name].</span>',
+    aboutText: "I'm interested in technology, creative problem-solving and building digital experiences. This portfolio shows what I'm working on and what I'm learning along the way.",
+    aboutNote: "Replace this text with a few personal sentences about yourself, your interests and your goals.",
+    githubProfile: "My GitHub profile", contactEyebrow: "LET'S CONNECT",
+    contactTitle: 'Have an idea?<br><span class="gradient-text">Let’s talk.</span>',
+    contactText: "Want to learn more about one of my projects or just have a chat? I'd love to hear from you.",
+    writeEmail: "Send an email", footer: "Built with curiosity and code.", backTop: "Back to top ↑",
+    github: "View on GitHub", demo: "Live demo"
+  }
+};
+
+let currentLanguage = "de";
+const projectGrid = document.getElementById("projectGrid");
+
+function safeExternalLink(url, label) {
+  if (!url || url.includes("DEIN-NAME")) return "";
+  return `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} <span>↗</span></a>`;
+}
+
+function renderProjects() {
+  projectGrid.innerHTML = projects.map((project, index) => {
+    const description = project.description[currentLanguage] || project.description.de;
+    const category = project.category[currentLanguage] || project.category.de;
+    const alt = project.imageAlt[currentLanguage] || project.imageAlt.de;
+    const links = [
+      safeExternalLink(project.github, translations[currentLanguage].github),
+      safeExternalLink(project.demo, translations[currentLanguage].demo)
+    ].filter(Boolean).join("");
+    return `
+      <article class="project-card reveal" style="--delay:${index * 90}ms">
+        <div class="project-image-wrap">
+          <img class="project-image" src="${project.image}" alt="${alt}" loading="lazy">
+          <span class="project-index">${project.number} / 0${projects.length}</span>
+        </div>
+        <div class="project-content">
+          <div class="project-topline"><span class="project-category">${category}</span><span class="project-year">${project.year}</span></div>
+          <h3>${project.title}</h3>
+          <p class="project-description">${description}</p>
+          <div class="tags">${project.tags.map(tag => `<span class="tag">${tag}</span>`).join("")}</div>
+          ${links ? `<div class="project-links">${links}</div>` : ""}
+        </div>
+      </article>`;
+  }).join("");
+  observeReveals();
+}
+
+function setLanguage(language) {
+  currentLanguage = language;
+  document.documentElement.lang = language;
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (translations[language][key]) element.textContent = translations[language][key];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(element => {
+    const key = element.dataset.i18nHtml;
+    if (translations[language][key]) element.innerHTML = translations[language][key];
+  });
+  document.getElementById("languageToggle").textContent = language === "de" ? "EN" : "DE";
+  renderProjects();
+}
+
+document.getElementById("languageToggle").addEventListener("click", () => {
+  setLanguage(currentLanguage === "de" ? "en" : "de");
+});
+
+let revealObserver;
+function observeReveals() {
+  if (revealObserver) revealObserver.disconnect();
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
+    return;
+  }
+  revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal:not(.visible)").forEach(element => revealObserver.observe(element));
+}
+
+setLanguage("de");

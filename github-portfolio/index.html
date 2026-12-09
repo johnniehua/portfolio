@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Mein Entwickler-Portfolio – Projekte, Technologien und Kontakt.">
+  <title>Portfolio | Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Portfolio Startseite"><span class="brand-mark">&lt;/&gt;</span><span>portfolio<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="#projects" data-i18n="navProjects">Projekte</a>
+      <a href="#about" data-i18n="navAbout">Über mich</a>
+      <a href="#contact" data-i18n="navContact">Kontakt</a>
+    </nav>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">PERSÖNLICHES PORTFOLIO</span></div>
+        <h1 data-i18n-html="heroTitle">Ideen werden zu<br><span class="gradient-text">digitalen Projekten.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Willkommen auf meinem Portfolio. Hier findest du eine Auswahl meiner Projekte, Experimente und Dinge, die ich mit Leidenschaft entwickle.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects"><span data-i18n="viewProjects">Projekte entdecken</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about" data-i18n="moreAbout">Mehr über mich <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-line"></span><span data-i18n="meta">LERNEN · BAUEN · VERBESSERN</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstrakte Illustration eines digitalen Projekts">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glass">
+          <div class="glass-top"><span></span><span></span><span></span><small>BUILD / CREATE</small></div>
+          <div class="code-lines"><i class="line long"></i><i class="line medium"></i><i class="line short"></i><i class="line long accent"></i><i class="line medium"></i><i class="line tiny"></i></div>
+          <div class="glass-bottom"><span class="pulse-ring">✳</span><span>CREATIVE<br>DEVELOPMENT</span><b>01 — ∞</b></div>
+        </div>
+        <div class="floating-chip chip-top">✦ <span data-i18n="chipCreative">Kreativ denken</span></div>
+        <div class="floating-chip chip-bottom">⌘ <span>Code / Create</span></div>
+      </div>
+    </section>
+
+    <section class="projects-section section-shell" id="projects">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="eyebrow-number">01 /</span> <span data-i18n="projectsEyebrow">AUSGEWÄHLTE ARBEITEN</span></div><h2 data-i18n="projectsTitle">Meine Projekte<span class="gradient-text">.</span></h2></div>
+        <p data-i18n="projectsIntro">Eine Sammlung von Ideen, an denen ich gearbeitet habe. Weitere Projekte folgen.</p>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <!-- Projektkarten werden in script.js aus der projects-Liste erzeugt. -->
+      </div>
+      <p class="edit-hint"><span aria-hidden="true">✳</span> <span data-i18n="editHint">Tipp: Passe die Beispielprojekte in</span> <code>script.js</code> <span data-i18n="editHintEnd">an deine eigenen Arbeiten an.</span></p>
+    </section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-card reveal">
+        <div class="about-visual"><div class="about-monogram">DEV<span>.</span></div><div class="about-orbit"></div><span class="about-caption">CURIOUS BY NATURE</span></div>
+        <div class="about-copy">
+          <div class="eyebrow"><span class="eyebrow-number">02 /</span> <span data-i18n="aboutEyebrow">DIE PERSON DAHINTER</span></div>
+          <h2 data-i18n-html="aboutTitle">Hi, ich bin<br><span class="gradient-text">[Dein Name].</span></h2>
+          <p data-i18n="aboutText">Ich interessiere mich für Technologie, kreative Problemlösungen und die Entwicklung digitaler Erlebnisse. Dieses Portfolio zeigt, woran ich arbeite und was ich dabei lerne.</p>
+          <p class="about-note" data-i18n="aboutNote">Ersetze diesen Text durch ein paar persönliche Sätze über dich, deine Interessen und deine Ziele.</p>
+          <a class="text-link" href="https://github.com/" target="_blank" rel="noreferrer"><span data-i18n="githubProfile">Mein GitHub-Profil</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-inner reveal">
+        <div class="eyebrow"><span class="eyebrow-number">03 /</span> <span data-i18n="contactEyebrow">IN VERBINDUNG BLEIBEN</span></div>
+        <h2 data-i18n-html="contactTitle">Eine Idee im Kopf?<br><span class="gradient-text">Lass uns sprechen.</span></h2>
+        <p data-i18n="contactText">Du möchtest mehr über eines meiner Projekte erfahren oder dich austauschen? Ich freue mich auf deine Nachricht.</p>
+        <a class="button button-primary" href="mailto:deine.email@example.com"><span data-i18n="writeEmail">E-Mail schreiben</span><span aria-hidden="true">↗</span></a>
+        <div class="contact-socials"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:deine.email@example.com">E-Mail ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>portfolio<span class="brand-dot">.</span></span></a><span data-i18n="footer">Mit Neugier und Code erstellt.</span><a href="#home" data-i18n="backTop">Zurück nach oben ↑</a></footer>
+</body>
+</html>

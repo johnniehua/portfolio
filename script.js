@@ -6,18 +6,23 @@
 const projects = [
   {
     number: "01",
-    title: "Projekt Eins",
+    title: "Webseite",
     category: { de: "Webentwicklung", en: "Web development" },
     year: "2025",
     description: {
-      de: "Beschreibe hier kurz dein Projekt: Was macht es, welches Problem löst es und was war deine Aufgabe?",
-      en: "Briefly describe your project: what it does, which problem it solves and what your contribution was."
+      de: "Dieses Webprojekt entstand im Rahmen meines Studiums und wurde gemeinsam in einem zehnköpfigen Team entwickelt." +
+        "Mein Schwerpunkt lag auf der Frontend-Entwicklung sowie der Integration des Frontends mit dem Backend. Weitere Teammitglieder waren für die Backend-Entwicklung und das Testing verantwortlich."+
+        "Durch die Zusammenarbeit konnten wir eine vollständige Webanwendung realisieren und unsere Kenntnisse in der teamorientierten Softwareentwicklung vertiefen.",
+      en: "This web project was developed as part of my university studies in a team of ten."+
+       " My main responsibilities focused on frontend development and integrating the frontend with the backend. "+
+       " Other team members were responsible for backend development and testing. "+
+        "Through this collaboration, we built a complete web application and further developed our skills in collaborative software development."
     },
     image: "assets/project-01.svg",
     imageAlt: { de: "Abstrakte Vorschau für Projekt Eins", en: "Abstract preview for Project One" },
     tags: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/DEIN-NAME/PROJEKT-EINS",
-    demo: ""
+    github: "https://github.com/johnniehua/promotion-demo",
+    demo: "https://promotion-demo.onrender.com"
   },
   {
     number: "02",

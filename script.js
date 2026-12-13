@@ -34,7 +34,7 @@ const projects = [
 "Diese Webseite entstand im Rahmen eines zweiwöchigen Kurses mit dem Titel **„From Web Basics to Digital Makerspaces“** in Finnland."+
 "Während des Kurses wurden die grundlegenden Kenntnisse in HTML, CSS und JavaScript wiederholt, vertieft und praktisch angewendet."+
 "Ziel war es, die erlernten Webentwicklungskompetenzen in einem eigenen Projekt umzusetzen."+
-"Die Webseite wurde vollständig mit Frontend-Technologien entwickelt. Sie basiert auf HTML, CSS und JavaScript und verfügt über keine Anbindung an ein Backend oder eine serverseitige Datenbank."+
+"Die Webseite wurde vollständig mit Frontend-Technologien entwickelt. Sie basiert auf HTML, CSS und JavaScript und verfügt über keine Anbindung an ein Backend oder eine serverseitige Datenbank.",
       en: "### Project Description"+
 "This website was developed as part of a two-week course entitled **“From Web Basics to Digital Makerspaces”** in Finland."+
 "During the course, the fundamental concepts of HTML, CSS and JavaScript were revisited, further developed and applied in practice."+

@@ -26,18 +26,26 @@ const projects = [
   },
   {
     number: "02",
-    title: "Projekt Zwei",
-    category: { de: "Anwendung", en: "Application" },
+    title: "ICT Summerschool 2026 Finnland",
+    category: { de: "Webenticklung", en: "Web development" },
     year: "2025",
     description: {
-      de: "Füge eine weitere Arbeit hinzu. Nenne interessante Funktionen, verwendete Technologien oder was du dabei gelernt hast.",
-      en: "Add another piece of work. Mention interesting features, technologies used or what you learned."
+      de: "### Projektbeschreibung"+
+"Diese Webseite entstand im Rahmen eines zweiwöchigen Kurses mit dem Titel **„From Web Basics to Digital Makerspaces“** in Finnland."+
+"Während des Kurses wurden die grundlegenden Kenntnisse in HTML, CSS und JavaScript wiederholt, vertieft und praktisch angewendet."+
+"Ziel war es, die erlernten Webentwicklungskompetenzen in einem eigenen Projekt umzusetzen."+
+"Die Webseite wurde vollständig mit Frontend-Technologien entwickelt. Sie basiert auf HTML, CSS und JavaScript und verfügt über keine Anbindung an ein Backend oder eine serverseitige Datenbank."+
+      en: "### Project Description"+
+"This website was developed as part of a two-week course entitled **“From Web Basics to Digital Makerspaces”** in Finland."+
+"During the course, the fundamental concepts of HTML, CSS and JavaScript were revisited, further developed and applied in practice."+
+"The aim was to put the acquired web development skills into practice by creating an individual project."+
+"The website was developed entirely using frontend technologies. It is built with HTML, CSS and JavaScript and does not include any backend integration or server-side database."
     },
     image: "assets/project-02.svg",
     imageAlt: { de: "Abstrakte Vorschau für Projekt Zwei", en: "Abstract preview for Project Two" },
     tags: ["Python", "API", "Git"],
-    github: "https://github.com/DEIN-NAME/PROJEKT-ZWEI",
-    demo: ""
+    github: "https://github.com/johnniehua/ICT-Summerschool-2026.git",
+    demo: "https://johnniehua.github.io/ICT-Summerschool-2026/HTML/sehenswertes.html"
   },
   {
     number: "03",

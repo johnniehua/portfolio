@@ -24,35 +24,29 @@ const projects = [
     github: "https://github.com/johnniehua/promotion-demo",
     demo: "https://promotion-demo.onrender.com"
   },
- 
-{
+  {
     number: "02",
     title: "ICT Summerschool 2026 Finnland",
-    category: {
-        de: "Webentwicklung",
-        en: "Web development"
-    },
-    year: "2026",
-
+    category: { de: "Webenticklung", en: "Web development" },
+    year: "2025",
     description: {
-        de: `### Projektbeschreibung
-    Diese Webseite entstand im Rahmen eines zweiwöchigen Kurses mit dem Titel **„From Web Basics to Digital Makerspaces“** in Finnland.
-    Während des Kurses wurden die grundlegenden Kenntnisse in HTML, CSS und JavaScript wiederholt, vertieft und praktisch angewendet. Ziel war es, die erlernten Webentwicklungskompetenzen in einem eigenen Projekt umzusetzen.
-    Die Webseite wurde vollständig mit Frontend-Technologien entwickelt. Sie basiert auf HTML, CSS und JavaScript und verfügt über keine Anbindung an ein Backend oder eine serverseitige Datenbank.`,
-    en: `### Project Description
-    This website was developed as part of a two-week course entitled **“From Web Basics to Digital Makerspaces”** in Finland.
-    During the course, the fundamental concepts of HTML, CSS and JavaScript were revisited, further developed and applied in practice. The aim was to put the acquired web development skills into practice by creating an individual project.
-    The website was developed entirely using frontend technologies. It is built with HTML, CSS and JavaScript and does not include any backend integration or server-side database.`
+      de: "### Projektbeschreibung"+
+"Diese Webseite entstand im Rahmen eines zweiwöchigen Kurses mit dem Titel **„From Web Basics to Digital Makerspaces“** in Finnland."+
+"Während des Kurses wurden die grundlegenden Kenntnisse in HTML, CSS und JavaScript wiederholt, vertieft und praktisch angewendet."+
+"Ziel war es, die erlernten Webentwicklungskompetenzen in einem eigenen Projekt umzusetzen."+
+"Die Webseite wurde vollständig mit Frontend-Technologien entwickelt. Sie basiert auf HTML, CSS und JavaScript und verfügt über keine Anbindung an ein Backend oder eine serverseitige Datenbank.",
+      en: "### Project Description"+
+"This website was developed as part of a two-week course entitled **“From Web Basics to Digital Makerspaces”** in Finland."+
+"During the course, the fundamental concepts of HTML, CSS and JavaScript were revisited, further developed and applied in practice."+
+"The aim was to put the acquired web development skills into practice by creating an individual project."+
+"The website was developed entirely using frontend technologies. It is built with HTML, CSS and JavaScript and does not include any backend integration or server-side database."
     },
     image: "assets/project-02.svg",
-    imageAlt: {
-    de: "Abstrakte Vorschau für Projekt Zwei",
-    en: "Abstract preview for Project Two"
-      },
+    imageAlt: { de: "Abstrakte Vorschau für Projekt Zwei", en: "Abstract preview for Project Two" },
     tags: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/johnniehua/ICT-Summerschool-2026",
+    github: "https://github.com/johnniehua/ICT-Summerschool-2026.git",
     demo: "https://johnniehua.github.io/ICT-Summerschool-2026/HTML/sehenswertes.html"
-},
+  },
   {
     number: "03",
     title: "Projekt Drei",

@@ -6,19 +6,24 @@
 const projects = [
   {
     number: "01",
-    title: "Webseite",
+    title: "Promotion Jobbörse",
     category: { de: "Webentwicklung", en: "Web development" },
     year: "2025",
     description: {
-      de: "Dieses Webprojekt entstand im Rahmen meines Studiums und wurde gemeinsam in einem zehnköpfigen Team entwickelt." +
+      de: 
+        "Dieses Webprojekt entstand im Rahmen meines Studiums und wurde gemeinsam in einem zehnköpfigen Team entwickelt." +
+        "Es handelt sich um eine Jobbörse wo Unternehmen Stellen auschreiben können und Studenten sich darauf Bewerben.
         "Mein Schwerpunkt lag auf der Frontend-Entwicklung sowie der Integration des Frontends mit dem Backend. Weitere Teammitglieder waren für die Backend-Entwicklung und das Testing verantwortlich."+
-        "Durch die Zusammenarbeit konnten wir eine vollständige Webanwendung realisieren und unsere Kenntnisse in der teamorientierten Softwareentwicklung vertiefen.",
-      en: "This web project was developed as part of my university studies in a team of ten."+
-       " My main responsibilities focused on frontend development and integrating the frontend with the backend. "+
-       " Other team members were responsible for backend development and testing. "+
+        "Durch die Zusammenarbeit konnten wir eine vollständige Webanwendung realisieren und unsere Kenntnisse in der teamorientierten Softwareentwicklung vertiefen."+
+        "Eine kleine Reduzierte Demo version ist zum testen verfügbar",
+      en: 
+        "This web project was developed as part of my university studies in a team of ten."+
+        "The main function of the website ist a jobmarket site where companies can post open jop positions and students can apply for them." +
+       " My main responsibilities focused on frontend development and integrating the frontend with the backend."+
+       "Other team members were responsible for backend development and testing. "+
         "Through this collaboration, we built a complete web application and further developed our skills in collaborative software development."
     },
-    image: "assets/project-01.svg",
+    image: "assets/promotion.png",
     imageAlt: { de: "Abstrakte Vorschau für Projekt Eins", en: "Abstract preview for Project One" },
     tags: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/johnniehua/promotion-demo",
@@ -41,7 +46,7 @@ const projects = [
 "The aim was to put the acquired web development skills into practice by creating an individual project."+
 "The website was developed entirely using frontend technologies. It is built with HTML, CSS and JavaScript and does not include any backend integration or server-side database."
     },
-    image: "assets/project-02.svg",
+    image: "assets/ICT.png",
     imageAlt: { de: "Abstrakte Vorschau für Projekt Zwei", en: "Abstract preview for Project Two" },
     tags: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/johnniehua/ICT-Summerschool-2026.git",
@@ -54,9 +59,9 @@ const projects = [
     year: "2024",
     description: {
       de: "In diesem Projekt habe ich den E-Commerce-Datensatz „Online Retail II“ mit PostgreSQL analysiert "+
-      "und die Ergebnisse mit Power BI visualisiert. Der Fokus lag auf der Untersuchung von"+ 
+      "und die Ergebnisse mit Power BI visualisiert. Der Fokus lag auf der Untersuchung von "+ 
       "Umsatzentwicklungen, Produktperformance und Kundenverhalten."+
-      "Durch SQL-Abfragen, Datenbereinigung und eine RFM-Analyse habe ich wertvolle Einblicke in das Kaufverhalten und die umsatzstärksten Kundensegmente gewonnen. Die Ergebnisse wurden in einem"+
+      "Durch SQL-Abfragen, Datenbereinigung und eine RFM-Analyse habe ich wertvolle Einblicke in das Kaufverhalten und die umsatzstärksten Kundensegmente gewonnen. Die Ergebnisse wurden in einem "+
         "interaktiven Power-BI-Dashboard aufbereitet.",
       en: "In this project, I analyzed the **Online Retail I**  e-commerce dataset using PostgreSQL and visualized the results with Power BI." +
         "The main focus was on sales trends, product performance, and customer behavior."+

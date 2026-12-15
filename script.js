@@ -49,18 +49,23 @@ const projects = [
   },
   {
     number: "03",
-    title: "Projekt Drei",
-    category: { de: "Experiment", en: "Experiment" },
+    title: "E-Commerce Sales & Customer Analytics",
+    category: { de: "Daten Analyse", en: "Data Analysis" },
     year: "2024",
     description: {
-      de: "Auch kleinere Experimente oder Lernprojekte sind willkommen. Zeige, womit du dich beschäftigt hast.",
-      en: "Smaller experiments and learning projects belong here too. Show what you have been exploring."
+      de: "In diesem Projekt habe ich den E-Commerce-Datensatz „Online Retail II“ mit PostgreSQL analysiert "+
+      "und die Ergebnisse mit Power BI visualisiert. Der Fokus lag auf der Untersuchung von"+ 
+      "Umsatzentwicklungen, Produktperformance und Kundenverhalten."+
+      "Durch SQL-Abfragen, Datenbereinigung und eine RFM-Analyse habe ich wertvolle Einblicke in das Kaufverhalten und die umsatzstärksten Kundensegmente gewonnen. Die Ergebnisse wurden in einem"+
+        "interaktiven Power-BI-Dashboard aufbereitet.",
+      en: "In this project, I analyzed the **Online Retail I**  e-commerce dataset using PostgreSQL and visualized the results with Power BI." +
+        "The main focus was on sales trends, product performance, and customer behavior."+
+        "Using SQL queries, data cleaning, and RFM analysis, I identified key insights into purchasing behavior and the most valuable customer segments. The findings were presented in an interactive Power BI dashboard."
     },
-    image: "assets/project-03.svg",
-    imageAlt: { de: "Abstrakte Vorschau für Projekt Drei", en: "Abstract preview for Project Three" },
-    tags: ["Design", "UI", "Prototyping"],
-    github: "https://github.com/DEIN-NAME/PROJEKT-DREI",
-    demo: ""
+    image: "assets/Kundenanalyse.png",
+    imageAlt: { de: "Vorschau für Projekt Drei", en: "Preview for Project three" },
+    tags: ["SQL", "Power BI", "Postgre SQL"],
+    github: "https://github.com/johnniehua/ecommerce-sql-data-analysis.git",
   },
   {
     number: "04",

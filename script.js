@@ -12,7 +12,7 @@ const projects = [
     description: {
       de: 
         "Dieses Webprojekt entstand im Rahmen meines Studiums und wurde gemeinsam in einem zehnköpfigen Team entwickelt." +
-        "Es handelt sich um eine Jobbörse wo Unternehmen Stellen auschreiben können und Studenten sich darauf Bewerben.
+        "Es handelt sich um eine Jobbörse wo Unternehmen Stellen auschreiben können und Studenten sich darauf Bewerben." +
         "Mein Schwerpunkt lag auf der Frontend-Entwicklung sowie der Integration des Frontends mit dem Backend. Weitere Teammitglieder waren für die Backend-Entwicklung und das Testing verantwortlich."+
         "Durch die Zusammenarbeit konnten wir eine vollständige Webanwendung realisieren und unsere Kenntnisse in der teamorientierten Softwareentwicklung vertiefen."+
         "Eine kleine Reduzierte Demo version ist zum testen verfügbar",

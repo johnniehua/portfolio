@@ -33,7 +33,7 @@ const projects = [
     number: "02",
     title: "ICT Summerschool 2026 Finnland",
     category: { de: "Webenticklung", en: "Web development" },
-    year: "2025",
+    year: "2026",
     description: {
       de: 
 "Diese Webseite entstand im Rahmen eines zweiwöchigen Kurses mit dem Titel **„From Web Basics to Digital Makerspaces“** in Finnland."+
@@ -56,7 +56,7 @@ const projects = [
     number: "03",
     title: "E-Commerce Sales & Customer Analytics",
     category: { de: "Daten Analyse", en: "Data Analysis" },
-    year: "2024",
+    year: "2026",
     description: {
       de: "In diesem Projekt habe ich den E-Commerce-Datensatz „Online Retail II“ mit PostgreSQL analysiert "+
       "und die Ergebnisse mit Power BI visualisiert. Der Fokus lag auf der Untersuchung von "+ 

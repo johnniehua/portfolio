@@ -69,22 +69,24 @@ const projects = [
     },
     image: "assets/Kundenanalyse.png",
     imageAlt: { de: "Vorschau für Projekt Drei", en: "Preview for Project three" },
-    tags: ["SQL", "Power BI", "Postgre SQL"],
+    tags: ["SQL", "Power BI", "Postgre SQL","data-analysis"],
     github: "https://github.com/johnniehua/ecommerce-sql-data-analysis.git",
   },
   {
     number: "04",
-    title: "Projekt Vier",
-    category: { de: "Weitere Arbeit", en: "More work" },
-    year: "2024",
+    title: "Netflix Data Analyse",
+    category: { de: "Data Analyse", en: "Data Analysis" },
+    year: "2026",
     description: {
-      de: "Du kannst beliebig viele Projekte ergänzen. Kopiere dafür einfach einen weiteren Eintrag in diese Liste.",
-      en: "You can add as many projects as you like. Just copy another entry into this list."
+      de: "Analyse eines Netflix-Datensatzes mit Python zur Untersuchung möglicher Erfolgsfaktoren von Filmen und Serien." +
+        "Mithilfe von Pandas, Matplotlib und Seaborn werden unter anderem Genre, IMDb-Bewertungen, Produktionsbudgets und Top-10-Erfolge ausgewertet und visualisiert.",
+      en: "Analysis of a Netflix dataset using Python to explore potential success factors of movies and TV shows. Using Pandas, Matplotlib, and Seaborn,"+
+        "the project examines and visualizes genres, IMDb ratings, production budgets, and Top 10 performance."
     },
-    image: "assets/project-04.svg",
+    image: "assets/Netflix.jpeg",
     imageAlt: { de: "Abstrakte Vorschau für Projekt Vier", en: "Abstract preview for Project Four" },
-    tags: ["Tools", "Code", "Learning"],
-    github: "https://github.com/DEIN-NAME/PROJEKT-VIER",
+    tags: ["Python", "data-analysis", "jupyter-notebook","pandas","numpy","matplotlib","seaborn"],
+    github: "https://github.com/johnniehua/Netflix-Data-Analysis.git",
     demo: ""
   }
 ];

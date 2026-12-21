@@ -99,35 +99,35 @@ const translations = {
     heroDescription: "Willkommen auf meinem Portfolio. Hier findest du eine Auswahl meiner Projekte, Experimente und Dinge, die ich mit Leidenschaft entwickle.",
     viewProjects: "Projekte entdecken", moreAbout: "Mehr über mich", meta: "LERNEN · BAUEN · VERBESSERN",
     chipCreative: "Kreativ denken", projectsEyebrow: "AUSGEWÄHLTE ARBEITEN", projectsTitle: "Meine Projekte",
-    projectsIntro: "Eine Sammlung von Ideen, an denen ich gearbeitet habe. Weitere Projekte folgen.",
-    editHint: "Tipp: Passe die Beispielprojekte in", editHintEnd: "an deine eigenen Arbeiten an.",
-    aboutEyebrow: "DIE PERSON DAHINTER", aboutTitle: 'Hi, ich bin<br><span class="gradient-text">[Dein Name].</span>',
-    aboutText: "Ich interessiere mich für Technologie, kreative Problemlösungen und die Entwicklung digitaler Erlebnisse. Dieses Portfolio zeigt, woran ich arbeite und was ich dabei lerne.",
-    aboutNote: "Ersetze diesen Text durch ein paar persönliche Sätze über dich, deine Interessen und deine Ziele.",
+    projectsIntro: "Eine Sammlung von Projekten die ich während meines Studiums oder in meiner Freizeit entwickelt habe.",
+    editHint: "Tipp: testen sie gerne die Live-Demo wenn verfügbar",
+    aboutEyebrow: "DIE PERSON DAHINTER", aboutTitle: 'Hi, ich bin<br><span class="gradient-text">Johnnie Hua.</span>',
+    aboutText: "Ich interessiere mich für Technologie, kreative Problemlösungen und die Entwicklung digitaler Erlebnisse. Dieses Portfolio zeigt, was ich im Laufe meines Studiums und meiner Freizeit erlernt habe",
+    aboutNote: "Ich bin Informatikstudent kurz vor dem Studienabschluss und möchte mein erlerntes Wissen in der Praxis einsetzen, um echte Probleme zu lösen. Ich bin lernbegeistert, aufgeschlossen und freue mich darauf, neue Herausforderungen anzunehmen.",
     githubProfile: "Mein GitHub-Profil", contactEyebrow: "IN VERBINDUNG BLEIBEN",
     contactTitle: 'Eine Idee im Kopf?<br><span class="gradient-text">Lass uns sprechen.</span>',
     contactText: "Du möchtest mehr über eines meiner Projekte erfahren oder dich austauschen? Ich freue mich auf deine Nachricht.",
     writeEmail: "E-Mail schreiben", footer: "Mit Neugier und Code erstellt.", backTop: "Zurück nach oben ↑",
     github: "GitHub ansehen", demo: "Live-Demo"
   },
-  en: {
-    navProjects: "Projects", navAbout: "About", navContact: "Contact",
-    eyebrow: "PERSONAL PORTFOLIO",
-    heroTitle: 'Turning ideas into<br><span class="gradient-text">digital projects.</span>',
-    heroDescription: "Welcome to my portfolio. Explore a selection of projects, experiments and things I love building.",
-    viewProjects: "Explore projects", moreAbout: "More about me", meta: "LEARN · BUILD · IMPROVE",
-    chipCreative: "Think creatively", projectsEyebrow: "SELECTED WORK", projectsTitle: "My projects",
-    projectsIntro: "A collection of ideas I've been working on. More projects coming soon.",
-    editHint: "Tip: Customize the example projects in", editHintEnd: "with your own work.",
-    aboutEyebrow: "THE PERSON BEHIND IT", aboutTitle: 'Hey, I’m<br><span class="gradient-text">[Your Name].</span>',
-    aboutText: "I'm interested in technology, creative problem-solving and building digital experiences. This portfolio shows what I'm working on and what I'm learning along the way.",
-    aboutNote: "Replace this text with a few personal sentences about yourself, your interests and your goals.",
-    githubProfile: "My GitHub profile", contactEyebrow: "LET'S CONNECT",
-    contactTitle: 'Have an idea?<br><span class="gradient-text">Let’s talk.</span>',
-    contactText: "Want to learn more about one of my projects or just have a chat? I'd love to hear from you.",
-    writeEmail: "Send an email", footer: "Built with curiosity and code.", backTop: "Back to top ↑",
-    github: "View on GitHub", demo: "Live demo"
-  }
+en: {
+  navProjects: "Projects", navAbout: "About me", navContact: "Contact",
+  eyebrow: "PERSONAL PORTFOLIO",
+  heroTitle: 'Turning ideas into<br><span class="gradient-text">digital projects.</span>',
+  heroDescription: "Welcome to my portfolio. Here you'll find a selection of my projects, experiments and things I'm passionate about building.",
+  viewProjects: "Explore projects", moreAbout: "More about me", meta: "LEARN · BUILD · IMPROVE",
+  chipCreative: "Think creatively", projectsEyebrow: "SELECTED WORK", projectsTitle: "My projects",
+  projectsIntro: "A collection of projects I've developed during my studies or in my free time.",
+  editHint: "Tip: Try the live demo if available.",
+  aboutEyebrow: "THE PERSON BEHIND IT", aboutTitle: 'Hi, I’m<br><span class="gradient-text">Johnnie Hua.</span>',
+  aboutText: "I'm interested in technology, creative problem-solving and creating digital experiences. This portfolio showcases what I've learned throughout my studies and in my free time.",
+  aboutNote: "I'm a computer science student nearing graduation, and I want to apply what I've learned in practice to solve real-world problems. I'm eager to learn, open-minded and excited to take on new challenges.",
+  githubProfile: "My GitHub profile", contactEyebrow: "STAY IN TOUCH",
+  contactTitle: 'Have an idea in mind?<br><span class="gradient-text">Let’s talk.</span>',
+  contactText: "Would you like to learn more about one of my projects or exchange ideas? I'd love to hear from you.",
+  writeEmail: "Send an email", footer: "Built with curiosity and code.", backTop: "Back to top ↑",
+  github: "View on GitHub", demo: "Live demo"
+}
 };
 
 let currentLanguage = "de";
